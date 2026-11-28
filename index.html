@@ -1,0 +1,201 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Horizon Enterprise | Business introductions in the UAE</title>
+  <meta name="description" content="Horizon introduces businesses to the customers, partners and investors they need to reach. Based in Ajman Free Zone, UAE.">
+  <link rel="icon" href="favicon.jpeg" type="image/x-icon">
+  <script>
+    // Lets the CSS hide the hero until the intro animation starts.
+    // If the animation library never loads, the timeout shows everything anyway.
+    document.documentElement.classList.add("js");
+    setTimeout(function () { document.documentElement.classList.add("loaded"); }, 3500);
+  </script>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Instrument+Sans:wght@400;500;600&family=Marcellus&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+
+  <header class="nav" id="nav">
+    <a class="nav__brand" href="#top" aria-label="Horizon Enterprise, back to top">
+      <img src="logo-mark.png" alt="" width="54" height="35">
+      <span>Horizon</span>
+    </a>
+    <nav class="nav__links" aria-label="Main">
+      <a href="#services">Services</a>
+      <a href="#process">How it works</a>
+      <a href="#clients">Who we work with</a>
+    </nav>
+    <a class="btn btn--line nav__cta" href="#contact">Get in touch</a>
+  </header>
+
+  <main id="main">
+
+    <!-- Hero -->
+    <section class="hero" id="top">
+      <div class="wrap hero__inner">
+        <h1 class="hero__title" data-split>We introduce businesses to the people they need to reach.</h1>
+
+        <div class="hero__row">
+          <p class="hero__text" data-intro>Horizon is a business introduction company in Ajman Free Zone, UAE. We connect companies with customers, partners and investors, and stay involved until both sides are talking directly.</p>
+          <div class="hero__actions" data-intro>
+            <a class="btn btn--solid" href="#contact" data-magnetic>Start an introduction</a>
+            <a class="link" href="#process">See how it works</a>
+          </div>
+        </div>
+
+        <!-- The bridge: one line joining two sides -->
+        <div class="bridge" aria-hidden="true">
+          <div class="bridge__stage">
+            <svg class="bridge__svg" viewBox="0 0 1200 190" preserveAspectRatio="none" fill="none">
+              <path class="bridge__ghost" d="M14 170 C 320 -30, 880 -30, 1186 170" />
+              <path class="bridge__path" id="heroArc" d="M14 170 C 320 -30, 880 -30, 1186 170" />
+            </svg>
+            <span class="bridge__dot bridge__dot--a"></span>
+            <span class="bridge__dot bridge__dot--b"></span>
+          </div>
+          <div class="bridge__labels">
+            <span class="bridge__label">Your business</span>
+            <span class="bridge__label">Customers, partners, investors</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Statement -->
+    <section class="band band--light statement">
+      <div class="wrap">
+        <p class="statement__text" data-words>A good introduction saves months of searching and removes much of the risk of dealing with a stranger.</p>
+        <div class="pair">
+          <div class="pair__item" data-reveal>
+            <h2 class="h3">We present your business</h2>
+            <p>We take your company to a new market for the first time and explain its purpose and what it offers, clearly and credibly.</p>
+          </div>
+          <div class="pair__item" data-reveal>
+            <h2 class="h3">We connect you with opportunities</h2>
+            <p>We match buyers and clients with the right business or opportunity, and stay involved until both sides are talking directly.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Services -->
+    <section class="band band--light services" id="services">
+      <div class="wrap">
+        <header class="head">
+          <h2 class="h2" data-reveal>Four services, one outcome</h2>
+          <p class="head__text" data-reveal>A qualified first conversation between two parties who can do business together.</p>
+        </header>
+        <ul class="list">
+          <li class="list__row" data-reveal>
+            <h3 class="list__name">Company introduction</h3>
+            <p class="list__desc">We present a business, its purpose and its offer to a new market, audience or partner for the first time.</p>
+          </li>
+          <li class="list__row" data-reveal>
+            <h3 class="list__name">Client and buyer introduction</h3>
+            <p class="list__desc">We identify qualified buyers and clients and introduce them to a company's products or services.</p>
+          </li>
+          <li class="list__row" data-reveal>
+            <h3 class="list__name">Partner and supplier matching</h3>
+            <p class="list__desc">We connect businesses with distributors, suppliers, agents and service providers that fit their needs.</p>
+          </li>
+          <li class="list__row" data-reveal>
+            <h3 class="list__name">Investor introduction</h3>
+            <p class="list__desc">We present a business or opportunity to investors and arrange the first meetings.</p>
+          </li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- Process -->
+    <section class="band band--dark process" id="process">
+      <div class="wrap process__grid">
+        <header class="process__head">
+          <h2 class="h2" data-reveal>How an introduction happens</h2>
+          <p class="head__text" data-reveal>Five steps, from the first call to the moment you no longer need us in the room.</p>
+          <p class="process__note" data-reveal>Horizon acts as an introducer only. We do not hold client funds, give legal or financial advice, or sign agreements on a client's behalf. Our fees are agreed in writing before any introduction is made.</p>
+        </header>
+        <div class="steps" id="steps">
+          <span class="steps__track" aria-hidden="true"><span class="steps__fill" id="stepsFill"></span></span>
+          <ol class="steps__list">
+            <li class="step"><span class="step__num">1</span><div><h3 class="h3">Understand</h3><p>We learn your business, your goals and the kind of counterpart you want to meet.</p></div></li>
+            <li class="step"><span class="step__num">2</span><div><h3 class="h3">Identify</h3><p>We search our network and the market for parties that match.</p></div></li>
+            <li class="step"><span class="step__num">3</span><div><h3 class="h3">Verify</h3><p>We check that each party is genuine, interested and able to deliver.</p></div></li>
+            <li class="step"><span class="step__num">4</span><div><h3 class="h3">Introduce</h3><p>We present each side to the other and arrange the first meeting.</p></div></li>
+            <li class="step"><span class="step__num">5</span><div><h3 class="h3">Follow up</h3><p>We stay in contact until the parties are dealing with each other directly.</p></div></li>
+          </ol>
+        </div>
+      </div>
+    </section>
+
+    <!-- Who we work with -->
+    <section class="band band--light clients" id="clients">
+      <div class="wrap">
+        <header class="head">
+          <h2 class="h2" data-reveal>Who we work with</h2>
+        </header>
+        <ul class="tiles">
+          <li class="tile" data-reveal><h3 class="h3">Companies entering the Gulf</h3><p>Businesses arriving in the UAE and Gulf markets that need a trusted first point of contact.</p></li>
+          <li class="tile" data-reveal><h3 class="h3">Local businesses</h3><p>Companies here looking for new clients, suppliers or partners abroad.</p></li>
+          <li class="tile" data-reveal><h3 class="h3">Founders and owners</h3><p>People seeking investors or strategic partners for the next stage of growth.</p></li>
+          <li class="tile" data-reveal><h3 class="h3">Buyers and investors</h3><p>Those who want vetted opportunities instead of cold approaches.</p></li>
+        </ul>
+
+        <div class="values">
+          <h2 class="h2" data-reveal>What you can expect from us</h2>
+          <dl class="values__list">
+            <div class="value" data-reveal><dt>Trust</dt><dd>We introduce only parties we have checked and understood.</dd></div>
+            <div class="value" data-reveal><dt>Clarity</dt><dd>Both sides know who they are meeting, why, and on what terms.</dd></div>
+            <div class="value" data-reveal><dt>Fairness</dt><dd>An introduction must make sense for both parties, not only the one who engaged us.</dd></div>
+            <div class="value" data-reveal><dt>Discretion</dt><dd>Commercial information shared with us stays confidential.</dd></div>
+            <div class="value" data-reveal><dt>Growth</dt><dd>We measure our success by the growth of the businesses we connect.</dd></div>
+          </dl>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contact -->
+    <section class="band band--dark contact" id="contact">
+      <div class="wrap contact__inner">
+        <svg class="contact__arc" viewBox="0 0 600 90" fill="none" aria-hidden="true">
+          <path id="contactArc" d="M6 80 C 170 -14, 430 -14, 594 80" />
+        </svg>
+        <h2 class="contact__title" data-split>Tell us who you need to reach.</h2>
+        <p class="contact__text" data-reveal>We will tell you whether we can help, and how. Building bridges and connecting realities together is what we are here for.</p>
+        <!-- TODO: replace both YOUR-EMAIL placeholders with the company's real address -->
+        <div class="contact__actions" data-reveal>
+          <a class="btn btn--solid" href="mailto:YOUR-EMAIL" data-magnetic>Email us</a>
+          <span class="contact__address">YOUR-EMAIL</span>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="wrap footer__inner">
+      <img src="logo-mark.png" alt="Horizon Enterprise" width="150" height="126" loading="lazy">
+      <dl class="footer__facts">
+        <div><dt>Legal name</dt><dd>Horizon FZE LLC</dd></div>
+        <div><dt>Registered in</dt><dd>Ajman Free Zone, UAE</dd></div>
+        <div><dt>Licence number</dt><dd>2628222663888</dd></div>
+        <div><dt>Established</dt><dd>2026</dd></div>
+      </dl>
+      <nav class="footer__nav" aria-label="Footer">
+        <a href="#services">Services</a>
+        <a href="#process">How it works</a>
+        <a href="#clients">Who we work with</a>
+        <a href="#contact">Contact</a>
+      </nav>
+    </div>
+    <p class="wrap footer__copy">© 2026 Horizon FZE LLC. All rights reserved.</p>
+  </footer>
+
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>
